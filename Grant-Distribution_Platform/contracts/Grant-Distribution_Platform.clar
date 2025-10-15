@@ -183,7 +183,6 @@
     (ok true)
   )
 )
-
 ;; Add milestone to a grant
 (define-public (add-milestone
   (grant-id uint)
