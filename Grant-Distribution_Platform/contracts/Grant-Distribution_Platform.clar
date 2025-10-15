@@ -231,7 +231,6 @@
     (ok true)
   )
 )
-
 ;; Submit milestone completion proof
 (define-public (submit-milestone
   (grant-id uint)
