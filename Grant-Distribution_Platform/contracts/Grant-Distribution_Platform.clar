@@ -120,7 +120,6 @@
 (define-read-only (get-milestone-votes (grant-id uint) (milestone-id uint))
   (map-get? milestone-vote-counts { grant-id: grant-id, milestone-id: milestone-id })
 )
-
 ;; Create a new grant
 (define-public (create-grant 
   (recipient principal)
