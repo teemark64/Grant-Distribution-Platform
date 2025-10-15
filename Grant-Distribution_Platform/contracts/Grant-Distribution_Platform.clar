@@ -302,7 +302,6 @@
     (ok true)
   )
 )
-
 ;; Finalize milestone voting and distribute funds if approved
 (define-public (finalize-milestone (grant-id uint) (milestone-id uint))
   (let
