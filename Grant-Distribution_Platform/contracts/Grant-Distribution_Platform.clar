@@ -215,7 +215,6 @@
     (ok true)
   )
 )
-
 ;; Add reviewer to grant
 (define-public (add-reviewer (grant-id uint) (reviewer principal))
   (let
