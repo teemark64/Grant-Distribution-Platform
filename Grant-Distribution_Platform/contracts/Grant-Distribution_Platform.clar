@@ -264,7 +264,6 @@
     (ok true)
   )
 )
-
 ;; Vote on milestone completion
 (define-public (vote-on-milestone
   (grant-id uint)
