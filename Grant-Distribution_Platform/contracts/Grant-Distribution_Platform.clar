@@ -159,7 +159,6 @@
     (ok grant-id)
   )
 )
-
 ;; Fund a grant (activate it)
 (define-public (fund-grant (grant-id uint))
   (let
