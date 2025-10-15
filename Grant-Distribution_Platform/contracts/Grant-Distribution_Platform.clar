@@ -360,7 +360,6 @@
     )
   )
 )
-
 ;; Cancel grant and refund
 (define-public (cancel-grant (grant-id uint))
   (let
