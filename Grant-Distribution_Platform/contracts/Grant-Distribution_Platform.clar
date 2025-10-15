@@ -385,7 +385,6 @@
     (ok true)
   )
 )
-
 ;; Update platform fee (owner only)
 (define-public (set-platform-fee (new-fee uint))
   (begin
